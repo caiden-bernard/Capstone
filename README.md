@@ -9,3 +9,12 @@ After adding the poor training set, the reported MAE is 6.70. While it isn't bet
 
 
 
+The neural network did not win. The final table shows that the Neural Network was around .12 MAE behind the Linear Regression with Weekday OHE. However, this difference is pretty much negligible. If the noise limit is around 6.4, both models are functioning within an acceptable variance. Therefor, I would say that the real reason the Linear Regression model is better is because the neural network has a higher likelyhood of overfitting.
+
+What I gave the model was much more important than the type of model I used. When the models lacked the ability to understand the weekly cycle, they had no chance of getting close to the noise floor. Give them that knowledge, and they get incredibly close.
+
+On a real project, I would spend more time making sure that my algorithm has all of the required data to get the best result the first time. In this example, the models that didn't have the weekly cycle data performed very poorly. Once given the information, they performed well. All that I had to do was give it the information.
+
+Using a neural network wasn't necessary for this project. However, neural networks are capable of completing projects that linear regression models are not, such as the image classifer projects we've done in class. When the data becomes too complex or the features are hard to create by yourself, neural networks are the way to go.
+
+Unstructured data, such as audio and video, cannot be processed with a linear function. An overabundance of data, where a machine must make millions of observations, is best handled with a deep neural network that can learn on its own.
