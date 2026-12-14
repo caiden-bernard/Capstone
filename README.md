@@ -11,7 +11,7 @@ With hidden layers set to 32 and 16, it had an MAE of around 6.62. With hidden l
 
 
 
-After adding the poor training set, the reported MAE is 6.70. While it isn't better than Linear Regression with Weekday OHE, it is very close to being the best model I had for this problem.
+After adding the poor training set, the reported MAE is 14.57.
 
 
 
